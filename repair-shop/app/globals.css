@@ -131,3 +131,31 @@
   background-position: center;
   background-repeat: no-repeat;
 }
+
+@theme {
+  /* Definir el nombre de la animación y sus parámetros */
+  --animate-appear: appear 1s ease-in-out forwards;
+
+  /* Definir los fotogramas (keyframes) */
+  @keyframes appear {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  --animate-slide: slideDown 0.75s ease-in-out forwards;
+
+  @keyframes slideDown {
+    from {
+      transform: translateY(-40px);
+    }
+    to {
+      transform: translateY(0);
+    }
+  }
+}
